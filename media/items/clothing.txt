@@ -1,0 +1,31 @@
+module AffesMoods
+{
+    item Pad
+    {
+
+    }
+
+    item Pad_Groin
+    {
+        DisplayCategory = Bandage,
+        ItemType = base:clothing,
+        Weight 0.0,
+        BodyLocation = base:UnderwearBottom,
+        BodyLocation = base:Bandage_Groin,
+        ClothingItem = Absorbant_Pad,
+        WorldRender = false,
+        Hidden = true,
+    }
+
+    item Pad_Groin_Blood
+    {
+        DisplayCategory = Bandage,
+        ItemType = base:clothing,
+        Weight 0.0,
+        BodyLocation = base:UnderwearBottom,
+        BodyLocation = base:Bandage_Groin,
+        ClothingItem = Absorbant_Pad,
+        WorldRender = false,
+        Hidden = true,
+    }
+}
